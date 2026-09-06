@@ -5,7 +5,7 @@ A small neural network built from scratch with **Python + NumPy** to understand 
 
 ## 🎯 Goal
 
-Build, train, and eventually deploy a neural network **without hiding the fundamentals behind frameworks**.
+Build, train, understand and eventually deploy a neural network **without hiding the fundamentals behind frameworks**.
 
 ### Roadmap
 
