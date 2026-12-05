@@ -19,7 +19,7 @@ The first command that runs `network.py` prints predictions for all four inputs.
 
 [network.py](network.py) computes a dense hidden layer with four tanh units, applies the logistic output in [activation.py](activation.py), and updates both layers by backpropagation and gradient descent. The tests check the entire four-row truth table. This measures fit to the training examples.
 
-For a smaller example, run [neuron.py](neuron.py) for a weighted sum, [layer.py](layer.py) for a three-neuron ReLU layer, or [loss.py](loss.py) for mean squared error. Trading-strategy research was a separate idea in the original roadmap and has no dataset or evaluated model in this repository.
+For a smaller example, run [neuron.py](neuron.py) for a weighted sum, [layer.py](layer.py) for a three-neuron ReLU layer, or [loss.py](loss.py) for mean squared error.
 
 ## Contributing
 
