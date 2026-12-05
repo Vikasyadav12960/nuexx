@@ -1,38 +1,22 @@
+# Nuexx
 
-# Neural Network  🧠
+Train a two-layer neural network from scratch with Python and NumPy. The example learns XOR, which returns 1 when exactly one of its two inputs is 1.
 
-A small neural network built from scratch with **Python + NumPy** to understand how neural networks actually work under the hood.
+## Run the example
 
-## 🎯 Goal
+In a Python environment with NumPy support, run:
 
-Build, train, understand and eventually deploy a neural network **without hiding the fundamentals behind frameworks**.
-
-### Roadmap
-
-* [x] Single neuron
-* [ ] Neural network layers
-* [ ] Activation functions
-* [ ] Loss function
-* [ ] Backpropagation
-* [ ] Gradient descent
-* [ ] Training loop
-* [ ] Model evaluation
-* [ ] Deployment
-* [ ] Trading-strategy research
-
-## 🛠️ Stack
-
-* Python
-* NumPy
-* VS Code
-
-## 📁 Structure
-
-```text
-neural-network-from-scratch/
-├── neuron.py
-├── README.md
-└── .venv/
+```sh
+python -m pip install -r requirements.txt
+python network.py
+python network.py 1 0
+python -m unittest -v
 ```
 
-> **Principle:** Understand it first. Optimize it later.
+The first command that runs `network.py` prints predictions for all four inputs. Passing two bits prints one prediction. Training runs locally with a fixed seed each time.
+
+## Follow the math
+
+[network.py](network.py) computes a dense hidden layer with four tanh units, applies the logistic output in [activation.py](activation.py), and updates both layers by backpropagation and gradient descent. The tests check the entire four-row truth table. This measures fit to the training examples.
+
+For a smaller example, run [neuron.py](neuron.py) for a weighted sum, [layer.py](layer.py) for a three-neuron ReLU layer, or [loss.py](loss.py) for mean squared error. Trading-strategy research was a separate idea in the original roadmap and has no dataset or evaluated model in this repository.
